@@ -1,0 +1,12 @@
+{
+  "name": "blog-tech",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Blog de tecnologia, games e ofertas (gerador estático sem dependências)",
+  "scripts": {
+    "build": "node build.js",
+    "novo": "node new-post.js",
+    "preview": "node build.js && node preview.js"
+  },
+  "engines": { "node": ">=18" }
+}

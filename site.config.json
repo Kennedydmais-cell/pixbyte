@@ -1,0 +1,25 @@
+{
+  "name": "Pixel & Byte",
+  "tagline": "Tecnologia, games e as melhores ofertas — todo dia",
+  "description": "Notícias, guias e dicas de tecnologia, celulares, PCs, games e acessórios, com ofertas selecionadas para você comprar bem.",
+  "logoEmoji": "🎮",
+  "author": "Equipe Pixel & Byte",
+  "siteUrl": "",
+  "basePath": "",
+  "whatsapp": "",
+  "whatsappMessage": "Olá! Vim pelo blog Pixel & Byte e quero saber mais sobre: ",
+  "social": {
+    "instagram": "",
+    "youtube": "",
+    "tiktok": ""
+  },
+  "postsPerPage": 12,
+  "categories": [
+    { "slug": "noticias", "name": "Notícias", "emoji": "📰", "hue": 265, "desc": "O que está acontecendo no mundo da tecnologia." },
+    { "slug": "smartphones", "name": "Smartphones", "emoji": "📱", "hue": 205, "desc": "Celulares, dicas, comparativos e novidades." },
+    { "slug": "games", "name": "Games", "emoji": "🎮", "hue": 320, "desc": "Consoles, PC gamer, lançamentos e periféricos." },
+    { "slug": "pc-hardware", "name": "PC & Hardware", "emoji": "🖥️", "hue": 170, "desc": "Computadores, peças, upgrades e desempenho." },
+    { "slug": "acessorios", "name": "Acessórios", "emoji": "🎧", "hue": 28, "desc": "Capinhas, carregadores, fones e itens para o dia a dia." },
+    { "slug": "ofertas", "name": "Ofertas", "emoji": "🔥", "hue": 8, "desc": "Achados e guias para comprar com segurança." }
+  ]
+}
