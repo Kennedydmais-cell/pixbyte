@@ -16,7 +16,8 @@ const u = (p) => BASE + p;
 const abs = (p) => SITE + BASE + p;
 const slugify = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const fmtDate = (d) => new Date(d + 'T12:00:00').toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' });
-const todayBR = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Sao_Paulo' });
+const todayParts = Object.fromEntries(new Intl.DateTimeFormat('en', { timeZone: 'America/Sao_Paulo', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date()).map(({ type, value }) => [type, value]));
+const todayBR = `${todayParts.year}-${todayParts.month}-${todayParts.day}`;
 const waLink = (text) => (WA ? `https://wa.me/${WA}?text=${encodeURIComponent(text)}` : null);
 
 function write(rel, content) {
