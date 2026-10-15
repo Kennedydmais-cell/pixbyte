@@ -2,6 +2,8 @@
 
 Blog estático (rápido, grátis e sem banco de dados), pronto para o **GitHub Pages**. Você escreve artigos em arquivos `.md`, dá `git push` e o site é atualizado sozinho.
 
+**Endereço público atual:** https://pixbyte-k5d8qfw6.manus.space
+
 ## 1. Personalize (2 minutos)
 
 Edite `site.config.json`:
