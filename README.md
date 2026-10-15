@@ -1,6 +1,6 @@
 # Pixel & Byte — blog de tecnologia, games e ofertas
 
-Blog estático (rápido, grátis e sem banco de dados), pronto para o **GitHub Pages**. Você escreve artigos em arquivos `.md`, dá `git push` e o site é atualizado sozinho.
+Blog estático, rápido e sem banco de dados. A versão pública atual está em [pixbyte-k5d8qfw6.manus.space](https://pixbyte-k5d8qfw6.manus.space). O workflow `.github/workflows/deploy.yml` está preparado para GitHub Pages e publicará por push depois que a conexão do repositório e o Pages forem ativados.
 
 **Endereço público atual:** https://pixbyte-k5d8qfw6.manus.space
 
@@ -12,12 +12,11 @@ Edite `site.config.json`:
 - `whatsapp`: seu número com DDI e DDD, só números (ex.: `5562999999999`). Isso ativa o botão flutuante, os banners e os botões "Pedir no WhatsApp" nos produtos. Enquanto estiver vazio, esses botões ficam ocultos.
 - `social`: links do Instagram, YouTube e TikTok (opcional)
 
-## 2. Publicar no GitHub Pages
+## 2. Publicar no GitHub Pages (após conectar o repositório)
 
-1. Crie um repositório no GitHub (ex.: `meu-blog`). Para endereço `usuario.github.io`, nomeie o repositório `usuario.github.io`.
-2. Envie esta pasta para o repositório (branch `main`).
-3. No GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-4. A cada push o workflow `.github/workflows/deploy.yml` gera e publica o site. O endereço aparece na aba **Actions**.
+1. Conclua a conexão deste projeto a um repositório GitHub pelo fluxo de autorização da plataforma.
+2. No GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions** (se disponível para a visibilidade e a conta do repositório).
+3. Depois de ativado, o workflow `.github/workflows/deploy.yml` gera e publica o site a cada push. O endereço aparece na aba **Actions**.
 
 ## 3. Publicar artigos todo dia
 

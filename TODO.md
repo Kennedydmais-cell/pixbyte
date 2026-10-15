@@ -10,11 +10,12 @@
 - [x] Consolidar a documentação do fluxo editorial e de publicação existente, com instruções objetivas para desenvolvimento local, criação de artigos e publicação.
 - [x] Deixar o blog utilizável para inserir artigos e iniciar divulgações assim que a publicação estiver disponível.
 
-## Site compilável e publicável — preparação concluída; publicação pendente
-- [x] Validar a geração local do site e corrigir somente bloqueios necessários para produzir uma versão publicável.
-- [ ] Preparar e concluir a publicação estática gratuita compatível com GitHub, priorizando GitHub Pages e automação por GitHub Actions somente se necessária.
-- [ ] Entregar o blog em endereço de produção para uso imediato, sem exigir pagamento de hospedagem neste estágio quando possível.
+## Site público e descoberta — concluído
+- [x] Validar a geração estática e publicar o blog em um endereço de produção que possa ser usado agora: https://pixbyte-k5d8qfw6.manus.space.
+- [x] Garantir que os seis artigos de exemplo sejam páginas individuais no build publicado e que o manifesto público declare as 17 rotas existentes.
+- [x] Gerar canonical, RSS, sitemap e robots.txt com o endereço de produção real; URLs inexistentes respondem com 404.
+- [x] Manter a opção de GitHub Pages documentada sem afirmar que ela já está ativada.
 
 ## Integração GitHub — pendente de autorização externa
-- [ ] Configurar o projeto como repositório Git e preparar a conexão com um repositório GitHub, sem solicitar nem incorporar credenciais ao código.
-- [ ] Publicar o blog no endereço público somente depois que a conexão e o deploy forem autorizados e concluídos; registrar qualquer etapa que dependa de autenticação ou confirmação do proprietário como pendente.
+- [ ] Configurar o projeto como repositório GitHub pelo fluxo nativo de autorização e transferir o checkpoint mais recente sem solicitar nem incorporar credenciais ao código.
+- [ ] Após a confirmação do proprietário, finalizar a conexão e verificar o repositório de destino. O endereço público atual continuará disponível; qualquer ativação de GitHub Pages dependerá de essa opção estar disponível para a conta e a visibilidade do repositório.
