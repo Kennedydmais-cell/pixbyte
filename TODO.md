@@ -19,3 +19,9 @@
 ## Integração GitHub — pendente de autorização externa
 - [ ] Configurar o projeto como repositório GitHub pelo fluxo nativo de autorização e transferir o checkpoint mais recente sem solicitar nem incorporar credenciais ao código.
 - [ ] Após a confirmação do proprietário, finalizar a conexão e verificar o repositório de destino. O endereço público atual continuará disponível; qualquer ativação de GitHub Pages dependerá de essa opção estar disponível para a conta e a visibilidade do repositório.
+
+
+## Seleção de produtos e links de afiliado — em andamento
+- [ ] Pesquisar e adicionar ao Pixel & Byte dez links de afiliado do Mercado Livre para produtos populares nas áreas de acessórios eletrônicos, games/gamer, celulares e computadores.
+- [ ] Gerar os links pela ferramenta oficial de afiliados da conta autorizada, associar cada link ao produto correspondente e publicar uma matéria utilizável para divulgação.
+- [ ] Identificar a data e as fontes das listas consultadas e não afirmar um ranking único/global quando as fontes mostram listas por categoria ou faixas de vendidos.
