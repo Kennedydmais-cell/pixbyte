@@ -20,15 +20,13 @@
 - [ ] Configurar o projeto como repositório GitHub pelo fluxo nativo de autorização e transferir o checkpoint mais recente sem solicitar nem incorporar credenciais ao código.
 - [ ] Após a confirmação do proprietário, finalizar a conexão e verificar o repositório de destino. O endereço público atual continuará disponível; qualquer ativação de GitHub Pages dependerá de essa opção estar disponível para a conta e a visibilidade do repositório.
 
-
 ## Seleção de produtos e links de afiliado — concluída
 - [x] Pesquisar e adicionar ao Pixel & Byte dez links de afiliado do Mercado Livre para produtos populares nas áreas de acessórios eletrônicos, games/gamer, celulares e computadores.
 - [x] Gerar os links pela ferramenta oficial de afiliados da conta autorizada, associar cada link ao produto correspondente e publicar uma matéria utilizável para divulgação.
 - [x] Identificar a data e as fontes das listas consultadas e não afirmar um ranking único/global quando as fontes mostram listas por categoria ou faixas de vendidos.
 - [x] Confirmar a página pública com HTTP 200, dez links afiliados e presença no sitemap: https://pixbyte-k5d8qfw6.manus.space/selecao-tecnologia-mercado-livre/ (versão publicada bfd10c4df3d85f221a0d16ba3537803618ef93f6).
 
-
-## Fotos dos produtos afiliados — em andamento
-- [ ] Adicionar as imagens dos produtos no artigo de cada produto com link afiliado, para que a pessoa possa ver a imagem do produto que está comprando.
-- [ ] Usar uma imagem real e correspondente a cada um dos dez anúncios, mantendo os links de afiliado e exibindo as imagens nos cartões de produto.
-- [ ] Validar a página publicada com as dez imagens e concluir nova publicação.
+## Fotos dos produtos afiliados — concluída
+- [x] Adicionar as imagens dos produtos no artigo de cada produto com link afiliado, para que a pessoa possa ver a imagem do produto que está comprando.
+- [x] Usar uma imagem real correspondente a cada um dos dez modelos, mantendo os links de afiliado e exibindo as imagens nos cartões de produto.
+- [x] Validar a página publicada com as dez imagens e concluir nova publicação: HTTP 200, dez arquivos WebP válidos, dez links afiliados preservados; https://pixbyte-k5d8qfw6.manus.space/selecao-tecnologia-mercado-livre/ (versão publicada ef01eb051f13464fa98ddc0e68349027b7fe15bd).
