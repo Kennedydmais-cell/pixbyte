@@ -162,7 +162,8 @@ function productCard(pr, postTitle) {
   const ask = waLink(`${cfg.whatsappMessage}${pr.name}`);
   const buy = pr.link ? `<a class="btn btn-primary" href="${esc(pr.link)}" target="_blank" rel="sponsored nofollow noopener">Ver oferta ↗</a>` : '';
   const wa = ask ? `<a class="btn ${pr.link ? 'btn-ghost' : 'btn-wa'}" href="${esc(ask)}" target="_blank" rel="noopener">${pr.link ? 'Tirar dúvida' : 'Pedir no WhatsApp'}</a>` : '';
-  return `<div class="product">${pr.badge ? `<span class="badge">${esc(pr.badge)}</span>` : ''}<h4>${esc(pr.name)}</h4><p>${esc(pr.description || '')}</p>${pr.price ? `<div class="price">${esc(pr.price)}</div>` : ''}<div class="btn-row">${buy}${wa}</div></div>`;
+  const image = pr.image ? `<img class="product-image" src="${esc(u(pr.image))}" alt="${esc(pr.name)}" width="600" height="450" loading="lazy" decoding="async">` : '';
+  return `<div class="product">${image}${pr.badge ? `<span class="badge">${esc(pr.badge)}</span>` : ''}<h4>${esc(pr.name)}</h4><p>${esc(pr.description || '')}</p>${pr.price ? `<div class="price">${esc(pr.price)}</div>` : ''}<div class="btn-row">${buy}${wa}</div></div>`;
 }
 
 function waBanner(text) {
