@@ -178,6 +178,7 @@ function layout({ title, desc, path: p, body, type = 'website', jsonld, image })
   const cats = cfg.categories;
   const canonical = SITE ? `<link rel="canonical" href="${esc(abs(p))}">` : '';
   const ogUrl = SITE ? `<meta property="og:url" content="${esc(abs(p))}">` : '';
+  const metaImage = image ? (/^https?:\/\//i.test(image) ? image : abs(image.startsWith('/') ? image : `/${image}`)) : '';
   const soc = cfg.social || {};
   const socials = [['instagram', 'Instagram'], ['youtube', 'YouTube'], ['tiktok', 'TikTok']].filter(([k]) => soc[k]).map(([k, n]) => `<a href="${esc(soc[k])}" target="_blank" rel="noopener">${n}</a>`).join('');
   const waFloat = WA ? `<a class="wa-float" href="${esc(waLink(cfg.whatsappMessage + 'o blog'))}" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">💬<span>WhatsApp</span></a>` : '';
@@ -194,8 +195,11 @@ ${canonical}
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(d)}">
 ${ogUrl}
-${image ? `<meta property="og:image" content="${esc(image)}">` : ''}
-<meta name="twitter:card" content="summary_large_image">
+${metaImage ? `<meta property="og:image" content="${esc(metaImage)}">` : ''}
+<meta name="twitter:card" content="${metaImage ? 'summary_large_image' : 'summary'}">
+<meta name="twitter:title" content="${esc(title)}">
+<meta name="twitter:description" content="${esc(d)}">
+${metaImage ? `<meta name="twitter:image" content="${esc(metaImage)}">` : ''}
 <meta name="theme-color" content="#0b0b14">
 <link rel="icon" href="${u('/assets/favicon.svg')}" type="image/svg+xml">
 ${SITE ? `<link rel="alternate" type="application/rss+xml" title="${esc(cfg.name)}" href="${u('/feed.xml')}">` : ''}
