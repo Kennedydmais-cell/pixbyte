@@ -38,6 +38,12 @@
 - [x] Validar as informações factuais, o build, a rota, a capa e os links afiliados; publicar a versão final somente após a confirmação do proprietário.
 - [x] Confirmar a página pública com HTTP 200, a capa com HTTP 200, três links afiliados e presença no sitemap. Versão publicada: `5f75b8a724bcdcfa9918778a539fb29b6ca996af`.
 
+
+## Fotos dos produtos afiliados do GTA VI — publicação pendente
+- [ ] Associar imagens reais aos três produtos com links de afiliado do artigo GTA VI — WD_BLACK SN850P 1 TB, controle DualSense e headset Redragon Zeus Lite — para que cada foto apareça junto ao produto no artigo e na faixa “Achados e ofertas” da página inicial.
+- [ ] Preservar os dez cartões e as dez fotos já existentes no artigo de seleção de produtos do Mercado Livre.
+- [ ] Publicar a correção e confirmar que as três fotos dos produtos e respectivos links afiliados permanecem disponíveis no artigo GTA VI e na vitrine da página inicial.
+
 ## Identificação, contato e privacidade para AdSense — concluído
 - [x] Criar uma página pública de contato com a razão social, CNPJ e e-mail que o proprietário forneceu para publicação.
 - [x] Criar uma política de privacidade em português que descreva as práticas atuais do site, os links afiliados do Mercado Livre, os direitos LGPD, os registros técnicos do provedor e o tratamento que ocorrerá caso o Google AdSense seja ativado.

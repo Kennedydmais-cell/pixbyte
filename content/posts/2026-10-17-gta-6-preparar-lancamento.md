@@ -10,14 +10,17 @@ draft: false
 tags: [gta 6, ps5, xbox series, ssd, controle, headset, lançamento]
 products:
   - name: "WD_BLACK SN850P 1 TB NVMe M.2 com dissipador (PS5)"
+    image: /assets/products/wd-black-sn850p-1tb.png
     description: "SSD PCIe 4.0 de 1 TB com dissipador integrado. Confira as medidas e a compatibilidade do modelo com a sua versão do PS5 antes de comprar."
     badge: "Expansão M.2 para PS5"
     link: https://meli.la/2EbcqFv
   - name: "Controle Sony DualSense sem fio extra (PS5)"
+    image: /assets/products/sony-dualsense.webp
     description: "Uma opção de controle reserva para PS5. Quem usa Xbox Series deve escolher um controle compatível com o próprio console."
     badge: "Somente PS5"
     link: https://meli.la/14sBF84
   - name: "Headset gamer Redragon Zeus Lite com microfone removível"
+    image: /assets/products/redragon-zeus-lite.jpg
     description: "Uma opção de headset gamer. Confira no anúncio o tipo de conexão e a compatibilidade com seu console antes de comprar."
     badge: "Áudio e comunicação"
     link: https://meli.la/2jAxwob
