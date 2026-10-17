@@ -1,9 +1,9 @@
 ---
 title: Sobre o blog
-description: Quem somos e o que você encontra por aqui.
+description: Quem somos e o que você encontra no Pixel & Byte.
 ---
 
-Aqui você encontra **notícias, guias e dicas de tecnologia**: celulares, computadores, games e acessórios, com linguagem simples e foco em ajudar você a comprar bem.
+O Pixel & Byte publica **notícias, guias e dicas de tecnologia** sobre celulares, computadores, games e acessórios, com linguagem simples e foco em ajudar você a comprar bem.
 
 ## O que publicamos
 
@@ -14,4 +14,4 @@ Aqui você encontra **notícias, guias e dicas de tecnologia**: celulares, compu
 
 ## Fale com a gente
 
-Dúvidas sobre qual produto escolher? Use o botão de WhatsApp do site e conversamos com você.
+Para dúvidas, sugestões ou correções editoriais, escreva para [investimentosimperial5@gmail.com](mailto:investimentosimperial5@gmail.com) ou use a página [Contato](/contato/).

@@ -1,20 +1,14 @@
 ---
-title: Privacidade e links de afiliados
-description: Como funcionam os links de afiliados e quais dados este site coleta.
+title: Política de Afiliados
+description: Como funcionam os links afiliados do Pixel & Byte e a divulgação de comissões.
 ---
 
 ## Links de afiliados
 
-Alguns links de produtos neste site são **links de afiliados**. Se você clicar e comprar, podemos receber uma comissão da loja, **sem custo adicional para você**. Isso ajuda a manter o blog no ar. Nossas recomendações não mudam por causa disso: indicamos o que faz sentido para o leitor.
+Alguns links de produtos neste site são **links de afiliados**. Se você clicar e comprar, o Pixel & Byte poderá receber uma comissão da loja, **sem custo adicional para você**. A loja processa a compra e define preço, frete, pagamento e disponibilidade.
 
-Preços, frete e disponibilidade são definidos pelas lojas e podem mudar a qualquer momento. Confira sempre na página da loja antes de comprar.
+As recomendações editoriais são produzidas para ajudar o leitor a comparar opções. A existência de comissão não garante que um produto seja adequado a todas as pessoas; confira as características, avaliações, preço e condições diretamente na página da loja antes de comprar.
 
-## Privacidade
+Preços, frete, estoque e condições podem mudar a qualquer momento. Acesse a página do produto para conferir os dados atualizados.
 
-Este site não exige cadastro e não coleta dados pessoais diretamente. Ao clicar nos botões de WhatsApp, você é levado ao aplicativo e a conversa passa a seguir as regras do WhatsApp. As lojas parceiras podem usar cookies próprios ao receber seu clique.
-
-Se este site passar a usar ferramentas de estatísticas ou anúncios, esta página será atualizada.
-
-## Contato
-
-Pelo WhatsApp, pelo botão disponível em todas as páginas.
+Para saber como o site trata informações, consulte a [Política de Privacidade](/privacidade/). Para falar com o responsável, acesse [Contato](/contato/).

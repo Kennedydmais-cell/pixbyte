@@ -231,7 +231,7 @@ ${body}
       <div class="socials">${socials}</div>
     </div>
     <div><h4>Categorias</h4>${cats.map((c) => `<a href="${u('/categoria/' + c.slug + '/')}">${esc(c.name)}</a>`).join('')}</div>
-    <div><h4>Blog</h4><a href="${u('/artigos/')}">Todos os artigos</a><a href="${u('/sobre/')}">Sobre</a><a href="${u('/afiliados/')}">Privacidade e afiliados</a>${SITE ? `<a href="${u('/feed.xml')}">RSS</a>` : ''}</div>
+    <div><h4>Blog</h4><a href="${u('/artigos/')}">Todos os artigos</a><a href="${u('/sobre/')}">Sobre</a><a href="${u('/contato/')}">Contato</a><a href="${u('/privacidade/')}">Privacidade</a><a href="${u('/afiliados/')}">Afiliados</a>${SITE ? `<a href="${u('/feed.xml')}">RSS</a>` : ''}</div>
   </div>
   <div class="wrap fine">Alguns links deste site são de afiliados: se você comprar por eles, podemos receber uma comissão, sem custo extra para você. Preços e disponibilidade podem mudar.<br>© ${new Date().getFullYear()} ${esc(cfg.name)}</div>
 </footer>

@@ -12,7 +12,7 @@
 
 ## Site público e descoberta — concluído
 - [x] Validar a geração estática e publicar o blog em um endereço de produção que possa ser usado agora: https://pixbyte-k5d8qfw6.manus.space.
-- [x] Garantir que os oito artigos sejam páginas individuais e que o manifesto público declare as 19 rotas atuais.
+- [x] Garantir que os oito artigos sejam páginas individuais e que o manifesto público declare as 21 rotas atuais.
 - [x] Gerar canonical, RSS, sitemap e robots.txt com o endereço de produção real; URLs inexistentes respondem com 404.
 - [x] Manter a opção de GitHub Pages documentada sem afirmar que ela já está ativada.
 
@@ -37,3 +37,10 @@
 - [x] Associar links oficiais de afiliado do Mercado Livre aos três itens mencionados no artigo: SSD NVMe M.2 para PS5 com dissipador, controle DualSense extra e headset gamer com microfone.
 - [x] Validar as informações factuais, o build, a rota, a capa e os links afiliados; publicar a versão final somente após a confirmação do proprietário.
 - [x] Confirmar a página pública com HTTP 200, a capa com HTTP 200, três links afiliados e presença no sitemap. Versão publicada: `5f75b8a724bcdcfa9918778a539fb29b6ca996af`.
+
+
+## Identificação, contato e privacidade para AdSense — em andamento
+- [ ] Criar uma página pública de contato com a razão social, CNPJ e e-mail que o proprietário forneceu para publicação.
+- [ ] Criar uma política de privacidade em português que descreva as práticas atuais do site, os links afiliados do Mercado Livre, os direitos LGPD, os registros técnicos do provedor e o tratamento que ocorrerá caso o Google AdSense seja ativado.
+- [ ] Atualizar os links do rodapé e a página Sobre; não afirmar que o AdSense já está instalado, que existe CMP ou que a aprovação do Google é garantida.
+- [ ] Validar rotas e metadados no Preview e, antes de tornar públicos a razão social, o CNPJ e o e-mail, mostrar ao proprietário a versão final e solicitar confirmação explícita.
