@@ -12,7 +12,7 @@
 
 ## Site público e descoberta — concluído
 - [x] Validar a geração estática e publicar o blog em um endereço de produção que possa ser usado agora: https://pixbyte-k5d8qfw6.manus.space.
-- [x] Garantir que os seis artigos de exemplo sejam páginas individuais no build publicado e que o manifesto público declare as 17 rotas existentes.
+- [x] Garantir que os oito artigos sejam páginas individuais e que o manifesto público declare as 19 rotas atuais.
 - [x] Gerar canonical, RSS, sitemap e robots.txt com o endereço de produção real; URLs inexistentes respondem com 404.
 - [x] Manter a opção de GitHub Pages documentada sem afirmar que ela já está ativada.
 
@@ -30,3 +30,10 @@
 - [x] Adicionar as imagens dos produtos no artigo de cada produto com link afiliado, para que a pessoa possa ver a imagem do produto que está comprando.
 - [x] Usar uma imagem real correspondente a cada um dos dez modelos, mantendo os links de afiliado e exibindo as imagens nos cartões de produto.
 - [x] Validar a página publicada com as dez imagens e concluir nova publicação: HTTP 200, dez arquivos WebP válidos, dez links afiliados preservados; https://pixbyte-k5d8qfw6.manus.space/selecao-tecnologia-mercado-livre/ (versão publicada ef01eb051f13464fa98ddc0e68349027b7fe15bd).
+
+## Artigo GTA VI — concluído
+- [x] Publicar no Pixel & Byte o artigo enviado sobre o que preparar antes do lançamento, preservando o texto e os links internos existentes, salvo correções factuais necessárias.
+- [x] Criar uma capa original e chamativa, apropriada ao tema, sem apresentar uma arte criada como imagem oficial do jogo.
+- [x] Associar links oficiais de afiliado do Mercado Livre aos três itens mencionados no artigo: SSD NVMe M.2 para PS5 com dissipador, controle DualSense extra e headset gamer com microfone.
+- [x] Validar as informações factuais, o build, a rota, a capa e os links afiliados; publicar a versão final somente após a confirmação do proprietário.
+- [x] Confirmar a página pública com HTTP 200, a capa com HTTP 200, três links afiliados e presença no sitemap. Versão publicada: `5f75b8a724bcdcfa9918778a539fb29b6ca996af`.
