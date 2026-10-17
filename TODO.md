@@ -38,9 +38,9 @@
 - [x] Validar as informações factuais, o build, a rota, a capa e os links afiliados; publicar a versão final somente após a confirmação do proprietário.
 - [x] Confirmar a página pública com HTTP 200, a capa com HTTP 200, três links afiliados e presença no sitemap. Versão publicada: `5f75b8a724bcdcfa9918778a539fb29b6ca996af`.
 
-
-## Identificação, contato e privacidade para AdSense — em andamento
-- [ ] Criar uma página pública de contato com a razão social, CNPJ e e-mail que o proprietário forneceu para publicação.
-- [ ] Criar uma política de privacidade em português que descreva as práticas atuais do site, os links afiliados do Mercado Livre, os direitos LGPD, os registros técnicos do provedor e o tratamento que ocorrerá caso o Google AdSense seja ativado.
-- [ ] Atualizar os links do rodapé e a página Sobre; não afirmar que o AdSense já está instalado, que existe CMP ou que a aprovação do Google é garantida.
-- [ ] Validar rotas e metadados no Preview e, antes de tornar públicos a razão social, o CNPJ e o e-mail, mostrar ao proprietário a versão final e solicitar confirmação explícita.
+## Identificação, contato e privacidade para AdSense — concluído
+- [x] Criar uma página pública de contato com a razão social, CNPJ e e-mail que o proprietário forneceu para publicação.
+- [x] Criar uma política de privacidade em português que descreva as práticas atuais do site, os links afiliados do Mercado Livre, os direitos LGPD, os registros técnicos do provedor e o tratamento que ocorrerá caso o Google AdSense seja ativado.
+- [x] Atualizar os links do rodapé e a página Sobre; não afirmar que o AdSense já está instalado, que existe CMP ou que a aprovação do Google é garantida.
+- [x] Validar as páginas e os metadados no Preview, mostrar a versão final, obter confirmação explícita do proprietário e publicar as páginas com os dados autorizados.
+- [x] Verificar Contato, Privacidade, Afiliados e Sobre com HTTP 200, canonical e sitemap públicos. Versão publicada: `09cec39506b20523b8a5e4a23952c62b1e4fcd4a`.
