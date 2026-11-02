@@ -70,3 +70,9 @@
 - [x] Confirmar na versão pública a rota do artigo com HTTP 200, 22 rotas no manifesto, presença no sitemap e RSS, link afiliado, divulgação de comissão e imagem WebP acessível. Versão publicada: `b1c1b0afd48c868ae1b9fba8a63d5eb8ea74de7c`.
 - [x] Manter o artigo de PC Gamer como rascunho até receber links de afiliado para teclado, mouse e controle.
 - [ ] Receber os links de afiliado do teclado Basike, mouse Attack Shark e controle Redfin; atualizar preços, validar os anúncios e publicar o artigo de PC Gamer.
+
+
+## Links do artigo PC Gamer recebidos — 02/11/2026
+- [x] Receber os três links fornecidos: teclado Basike Full Size (`https://meli.la/27xoi7V`), mouse Hrebos IF-603 (`https://meli.la/1hrR4W4`) e controle Redfin (`https://meli.la/28QfYB8`).
+- [x] Confirmar os destinos e baixar as fotos reais dos anúncios; as imagens agora correspondem aos três modelos enviados.
+- [ ] Atualizar o artigo com preços e especificações verificados, validar o build e publicar a versão final.
