@@ -38,7 +38,6 @@
 - [x] Validar as informações factuais, o build, a rota, a capa e os links afiliados; publicar a versão final somente após a confirmação do proprietário.
 - [x] Confirmar a página pública com HTTP 200, a capa com HTTP 200, três links afiliados e presença no sitemap. Versão publicada: `5f75b8a724bcdcfa9918778a539fb29b6ca996af`.
 
-
 ## Fotos dos produtos afiliados do GTA VI — concluído
 - [x] Associar imagens reais aos três produtos com links de afiliado do artigo GTA VI — WD_BLACK SN850P 1 TB, controle DualSense e headset Redragon Zeus Lite — para que cada foto apareça junto ao produto no artigo e na faixa “Achados e ofertas” da página inicial.
 - [x] Preservar os dez cartões e as dez fotos já existentes no artigo de seleção de produtos do Mercado Livre.
@@ -51,25 +50,23 @@
 - [x] Validar as páginas e os metadados no Preview, mostrar a versão final, obter confirmação explícita do proprietário e publicar as páginas com os dados autorizados.
 - [x] Verificar Contato, Privacidade, Afiliados e Sobre com HTTP 200, canonical e sitemap públicos. Versão publicada: `09cec39506b20523b8a5e4a23952c62b1e4fcd4a`.
 
-
 ## Dois artigos sobre setup gamer e GTA VI — em andamento
-- [ ] Publicar um artigo específico sobre cadeira gamer, com pelo menos um link oficial de afiliado do Mercado Livre.
+- [x] Publicar um artigo específico sobre cadeira gamer, com pelo menos um link oficial de afiliado do Mercado Livre.
 - [ ] Publicar um artigo sobre PC Gamer para streamers, destacando a importância de um PC adequado para jogar e transmitir, e incluir links oficiais de afiliado do Mercado Livre para teclado gamer, mouse gamer e controle gamer em promoção.
-- [ ] Incluir nos dois artigos informações atualizadas sobre o lançamento próximo de GTA VI, com data e plataformas confirmadas em fonte oficial; não apresentar uma versão para PC como confirmada se a Rockstar não a anunciou.
-- [ ] Pesquisar ofertas atuais no Mercado Livre, indicar a data em que os preços foram observados e alertar que valor, frete, disponibilidade e condições podem mudar.
-- [ ] Associar imagens reais correspondentes aos produtos divulgados e preservar a identificação de links afiliados no texto.
-- [ ] Validar as novas rotas, metadados SEO, sitemap, RSS e links afiliados no build; salvar checkpoint e publicar as duas páginas no endereço público do blog.
+- [x] Incluir nos dois artigos informações atualizadas sobre o lançamento próximo de GTA VI, com data e plataformas confirmadas em fonte oficial; não apresentar uma versão para PC como confirmada se a Rockstar não a anunciou.
+- [ ] Pesquisar ofertas atuais no Mercado Livre, indicar a data em que os preços foram observados e alertar que valor, frete, disponibilidade e condições podem mudar. A matéria da cadeira registra a consulta em 02/11/2026; atualizar os preços do PC Gamer antes da publicação.
+- [ ] Associar imagens reais correspondentes aos produtos divulgados e preservar a identificação de links afiliados no texto para ambas as matérias; a página da cadeira já cumpre este critério, mas os três links afiliados do PC ainda estão pendentes.
+- [ ] Validar as novas rotas, metadados SEO, sitemap, RSS e links afiliados no build; salvar checkpoint e publicar as duas páginas no endereço público do blog. A rota da cadeira já foi validada e publicada; falta concluir o artigo de PC Gamer.
 
-
-## Atualização dos dois artigos — 01/11/2026
-- [x] Preparar os rascunhos completos sobre cadeira gamer e PC Gamer para streamer, com imagens reais dos produtos nos cards, ofertas e preços observados em 01/11/2026, ressalva de variação de preço e fontes públicas.
-- [x] Atualizar ambos os textos com a informação oficial da Rockstar consultada hoje: lançamento em 19/11/2026 para PS5 e Xbox Series X|S; não declarar data ou requisitos de PC como confirmados.
-- [ ] Inserir URLs curtas oficiais de afiliado da conta para a cadeira Giant, teclado Basike, mouse Attack Shark e controle Redfin. A sessão do Mercado Livre está desconectada e o usuário não consegue assumir o navegador nesta sessão; os dois artigos permanecem com `draft: true` para evitar publicar links não afiliados ou quebrados.
-- [ ] Depois de inserir e validar os quatro links oficiais, retirar `draft: true`, validar o build, salvar o checkpoint e publicar as duas páginas.
-
+## Pesquisa e rascunhos iniciais — 01/11/2026
+- [x] Preparar os textos sobre cadeira gamer e PC Gamer para streamer, com imagens reais dos produtos nos cards, ofertas e preços observados em 01/11/2026, ressalva de variação de preço e fontes públicas.
+- [x] Atualizar ambos os textos com a informação oficial da Rockstar consultada em 01/11/2026: lançamento em 19/11/2026 para PS5 e Xbox Series X|S; não declarar data ou requisitos de PC como confirmados.
+- [x] Na etapa inicial, os links afiliados da cadeira, teclado Basike, mouse Attack Shark e controle Redfin ainda não estavam disponíveis, então ambos os textos foram mantidos como rascunho.
 
 ## Link da cadeira fornecido pelo proprietário — 02/11/2026
 - [x] Verificar que `https://meli.la/1JdbK7Z` abre o Perfil Social do vendedor no Mercado Livre e destaca a cadeira Giant Gamer de anúncio associado ao link.
 - [x] Conferir a página de produto: preço R$ 415 em 02/11/2026; a descrição alerta que é recondicionada, a cor é sortida e o item pode apresentar avarias ou faltar almofada, braços ou parafusos, embora o cabeçalho mostre “Novo”.
-- [ ] Inserir o link afiliado fornecido no cartão e no texto, substituir especificações e preço antigos pelas informações do anúncio e publicar o artigo da cadeira com a condição do produto claramente destacada.
-- [ ] Manter o artigo de PC Gamer como rascunho até receber links de afiliado para teclado, mouse e controle.
+- [x] Inserir o link afiliado fornecido no cartão e no texto, substituir as especificações e o preço antigos pelas informações do anúncio e publicar o artigo da cadeira com a condição do produto claramente destacada.
+- [x] Confirmar na versão pública a rota do artigo com HTTP 200, 22 rotas no manifesto, presença no sitemap e RSS, link afiliado, divulgação de comissão e imagem WebP acessível. Versão publicada: `b1c1b0afd48c868ae1b9fba8a63d5eb8ea74de7c`.
+- [x] Manter o artigo de PC Gamer como rascunho até receber links de afiliado para teclado, mouse e controle.
+- [ ] Receber os links de afiliado do teclado Basike, mouse Attack Shark e controle Redfin; atualizar preços, validar os anúncios e publicar o artigo de PC Gamer.
