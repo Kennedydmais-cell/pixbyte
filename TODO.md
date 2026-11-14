@@ -75,3 +75,10 @@
 - [x] Receber os três links fornecidos: teclado Basike Full Size (`https://meli.la/27xoi7V`), mouse Hrebos IF-603 (`https://meli.la/1hrR4W4`) e controle Redfin (`https://meli.la/28QfYB8`).
 - [x] Confirmar os destinos, baixar as fotos reais dos anúncios e atualizar cartões/texto com especificações e preços observados. Registrar a diferença entre o preço social do teclado (R$ 229) e o preço da página direta (R$ 249,99; cupom exibido de R$ 244,99), e avisar sobre as cinco avaliações do mouse e o status de atendimento do vendedor.
 - [x] Validar o build, a rota do artigo, os três links de afiliado, as três imagens, o sitemap e o RSS; publicar e confirmar a versão pública: https://pixbyte-k5d8qfw6.manus.space/pc-gamer-para-streamer-gta-6/ (versão `eab263134cf3f8c2c33bfa933499396593a3ae29`).
+
+
+## Cinco notícias de GTA VI — em andamento
+- [ ] Atender ao pedido: “Pesquise as principais notícias sobre o lançamento de GTA 6 e faça 5 artigos com títulos e IMAGENS bem chamativas nas capas, depois publique!”
+- [x] Produzir cinco artigos distintos em português, baseados em notícias atuais verificadas, com fontes ligadas junto aos fatos; separar informação oficial de rumor e evitar afirmações sem suporte.
+- [ ] Criar uma capa original, chamativa e diferente para cada artigo; usá-la no campo de capa correspondente e não apresentar a ilustração como material oficial da Rockstar.
+- [ ] Gerar o site, validar cinco novas rotas, metadados e imagens, atualizar sitemap/feed/manifesto, salvar o checkpoint e publicar as cinco páginas no endereço público do Pixel & Byte.

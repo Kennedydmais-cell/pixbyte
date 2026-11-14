@@ -1,0 +1,11 @@
+# GTA VI: The Album — nota de evidências
+
+**Acesso às fontes: 2026-11-13.** O anúncio da Rockstar, publicado em **17 de setembro de 2026**, informa que *Grand Theft Auto VI: The Album* é um álbum oficial de trilha sonora desenvolvido em parceria com a Atlantic Records e previsto para **19 de novembro**, simultaneamente ao jogo. O selo descreve 34 faixas originais; as seis primeiras estavam disponíveis nas plataformas de streaming no dia do anúncio. [Rockstar Games](https://www.rockstargames.com/newswire/article/7599a881942544/announcing-grand-theft-auto-vi-the-album-coming-november-19)
+
+A Rockstar também informa que as edições em vinil e CD chegam no lançamento do álbum e que havia pré-venda de edições limitadas, incluindo variantes exclusivas. Não apresentar “pré-venda” como garantia de disponibilidade atual, preço ou entrega em uma região específica. [Rockstar Games](https://www.rockstargames.com/newswire/article/7599a881942544/announcing-grand-theft-auto-vi-the-album-coming-november-19)
+
+A Billboard publicou cobertura independente em **17 de setembro de 2026**, confirmando os 34 títulos/faixas anunciados, lançamento em 19 de novembro junto ao jogo e seis músicas já disponíveis; detalha artistas e formatos físicos. É confirmação jornalística do anúncio, não fonte independente para além das declarações do projeto. [Billboard, Katie Bain](https://www.billboard.com/music/music-news/grand-theft-auto-vi-the-album-videogame-soundtrack-1236342337/)
+
+**Ângulo sugerido:** destacar o álbum como lançamento musical coordenado com o jogo e oportunidade para conhecer os seis singles já divulgados e acompanhar as edições colecionáveis; deixar claro que o anúncio não revelou a lista completa das 34 faixas.
+
+**Ressalvas editoriais:** atribuir quantidade, data, parceria e formatos à Rockstar/anúncio; não inferir que as 34 faixas estarão todas dentro do jogo ou em uma estação de rádio. A Rockstar diz que novas informações sobre trilha dinâmica e rádio do jogo virão separadamente. Os nomes/títulos dos singles variam em alguns detalhes entre a apresentação oficial e a reportagem da Billboard: usar grafia da Rockstar se listar as seis músicas. Nenhuma destas fontes confirma versão, data ou requisitos de PC; não acrescentar alegações sobre PC, rumores ou especulação.
