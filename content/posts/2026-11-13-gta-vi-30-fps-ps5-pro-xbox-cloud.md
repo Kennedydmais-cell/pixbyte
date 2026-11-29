@@ -7,7 +7,7 @@ excerpt: "Rockstar aponta 30 fps como meta e detalha PSSR e sombras com ray trac
 tags: [gta vi, gta 6, desempenho, ps5 pro, xbox, rockstar]
 featured: false
 draft: false
-image: /manus-storage/async-images/Wz6s9fSTCI8MIcS6uAxohO/image-2.webp
+image: /assets/images/gta-vi-30-fps-ps5-pro-xbox-cloud.webp
 ---
 
 A Rockstar detalhou alguns recursos técnicos de **GTA VI** e disse que o jogo tem como alvo **30 quadros por segundo** nos consoles da geração atual. A formulação descreve uma meta de desenvolvimento, não uma medição independente nem uma promessa de que a taxa ficará travada em 30 fps em todas as cenas. [Rockstar Games — detalhes técnicos](https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now) [Game Informer](https://gameinformer.com/2026/11/10/grand-theft-auto-vi-will-run-at-30-fps-on-all-consoles-but-ps5-pro-will-feature-improved)

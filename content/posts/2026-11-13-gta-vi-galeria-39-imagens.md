@@ -7,7 +7,7 @@ excerpt: "Rockstar publicou novas imagens oficiais de Vice City e além. A conta
 tags: [gta vi, gta 6, imagens, galeria, rockstar, vice city]
 featured: false
 draft: false
-image: /manus-storage/async-images/Wz6s9fSTCI8MIcS6uAxohO/image-5.webp
+image: /assets/images/gta-vi-galeria-39-imagens.webp
 ---
 
 A Rockstar publicou em 5 de novembro uma coleção de novas capturas de tela de **Grand Theft Auto VI**, chamada *Launch Gallery*. O estúdio apresenta as imagens como um olhar sobre **Vice City e além**, no estado fictício de Leonida. A contagem de **39 capturas** foi reportada pela IGN; ela não aparece como número no texto do anúncio da Rockstar. [Rockstar Newswire — Launch Gallery](https://www.rockstargames.com/newswire/article/39ak81277255o9/explore-the-grand-theft-auto-vi-launch-gallery) [IGN](https://www.ign.com/articles/rockstar-games-releases-39-new-gta-6-screenshots-to-celebrate-two-weeks-from-launch)

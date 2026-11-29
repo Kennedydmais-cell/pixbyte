@@ -4,7 +4,7 @@ slug: gta-6-preparar-lancamento
 date: 2026-10-17
 category: games
 excerpt: "GTA VI chega em 19/11/2026 para PS5 e Xbox Series. A pré-venda e o preço nos EUA já foram anunciados; veja como preparar o console sem comprar no escuro."
-image: /manus-storage/async-images/oomN0CZYSRpXjXUvuaRBb8/image-1.webp
+image: /assets/images/gta-6-preparar-lancamento.webp
 featured: true
 draft: false
 tags: [gta 6, ps5, xbox series, ssd, controle, headset, lançamento]

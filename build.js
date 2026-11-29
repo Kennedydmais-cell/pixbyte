@@ -14,6 +14,10 @@ const WA = String(cfg.whatsapp || '').replace(/\D/g, '');
 const esc = (s = '') => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const u = (p) => BASE + p;
 const abs = (p) => SITE + BASE + p;
+const assetSrc = (p) => {
+  const value = String(p ?? '');
+  return /^(?:[a-z][a-z\d+.-]*:|\/\/)/i.test(value) ? value : u(value.startsWith('/') ? value : `/${value}`);
+};
 const slugify = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const fmtDate = (d) => new Date(d + 'T12:00:00').toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' });
 const todayParts = Object.fromEntries(new Intl.DateTimeFormat('en', { timeZone: 'America/Sao_Paulo', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date()).map(({ type, value }) => [type, value]));
@@ -111,10 +115,10 @@ function md(src) {
       out.push(buf.join('\n')); continue;
     }
     const buf = [];
-    while (i < L.length && L[i].trim() && !(buf.length && isBlock(L[i]))) buf.push(L[i++]);
+      while (i < L.length && L[i].trim() && !(buf.length && isBlock(L[i]))) buf.push(L[i++]);
     out.push(`<p>${inline(buf.join(' '))}</p>`);
   }
-  return out.join('\n');
+  return out.join('\n').replace(/\b(href|src)="\/(?!\/)/g, (_, attr) => `${attr}="${BASE}/`);
 }
 
 // ---------- carregar conteúdo ----------
@@ -152,7 +156,7 @@ function loadPages() {
 
 // ---------- componentes ----------
 function cover(p) {
-  if (p.image) return `<img src="${esc(p.image)}" alt="" loading="lazy">`;
+  if (p.image) return `<img src="${esc(assetSrc(p.image))}" alt="" loading="lazy">`;
   const h = p.cat.hue;
   return `<svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="g${p.slug.length}${h}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(${h} 80% 38%)"/><stop offset="1" stop-color="hsl(${(h + 60) % 360} 85% 22%)"/></linearGradient></defs><rect width="640" height="360" fill="url(#g${p.slug.length}${h})"/><g fill="#fff" opacity=".07"><circle cx="540" cy="60" r="140"/><circle cx="90" cy="320" r="110"/><circle cx="330" cy="200" r="60"/></g><text x="320" y="215" font-size="110" text-anchor="middle">${p.cat.emoji}</text></svg>`;
 }
@@ -162,7 +166,7 @@ function productCard(pr, postTitle) {
   const ask = waLink(`${cfg.whatsappMessage}${pr.name}`);
   const buy = pr.link ? `<a class="btn btn-primary" href="${esc(pr.link)}" target="_blank" rel="sponsored nofollow noopener">Ver oferta ↗</a>` : '';
   const wa = ask ? `<a class="btn ${pr.link ? 'btn-ghost' : 'btn-wa'}" href="${esc(ask)}" target="_blank" rel="noopener">${pr.link ? 'Tirar dúvida' : 'Pedir no WhatsApp'}</a>` : '';
-  const image = pr.image ? `<img class="product-image" src="${esc(u(pr.image))}" alt="${esc(pr.name)}" width="600" height="450" loading="lazy" decoding="async">` : '';
+  const image = pr.image ? `<img class="product-image" src="${esc(assetSrc(pr.image))}" alt="${esc(pr.name)}" width="600" height="450" loading="lazy" decoding="async">` : '';
   return `<div class="product">${image}${pr.badge ? `<span class="badge">${esc(pr.badge)}</span>` : ''}<h4>${esc(pr.name)}</h4><p>${esc(pr.description || '')}</p>${pr.price ? `<div class="price">${esc(pr.price)}</div>` : ''}<div class="btn-row">${buy}${wa}</div></div>`;
 }
 
@@ -175,6 +179,7 @@ function waBanner(text) {
 function layout({ title, desc, path: p, body, type = 'website', jsonld, image }) {
   const full = title === cfg.name ? `${cfg.name} — ${cfg.tagline}` : `${title} | ${cfg.name}`;
   const d = desc || cfg.description;
+  const noindex = p === '/404.html';
   const cats = cfg.categories;
   const canonical = SITE ? `<link rel="canonical" href="${esc(abs(p))}">` : '';
   const ogUrl = SITE ? `<meta property="og:url" content="${esc(abs(p))}">` : '';
@@ -189,6 +194,7 @@ function layout({ title, desc, path: p, body, type = 'website', jsonld, image })
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(full)}</title>
 <meta name="description" content="${esc(d)}">
+${noindex ? '<meta name="robots" content="noindex,follow">' : ''}
 ${canonical}
 <meta property="og:type" content="${type}">
 <meta property="og:site_name" content="${esc(cfg.name)}">

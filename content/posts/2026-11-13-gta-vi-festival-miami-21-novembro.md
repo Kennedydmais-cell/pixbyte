@@ -7,7 +7,7 @@ excerpt: "Rockstar anuncia GTA VI: The Festival no Mana Wynwood, dois dias após
 tags: [gta vi, gta 6, festival, miami, música, rockstar]
 featured: false
 draft: false
-image: /manus-storage/async-images/Wz6s9fSTCI8MIcS6uAxohO/image-3.webp
+image: /assets/images/gta-vi-festival-miami-21-novembro.webp
 ---
 
 A Rockstar anunciou **GTA VI: The Festival**, um evento musical presencial marcado para **21 de novembro de 2026** no Mana Wynwood, em Miami. A iniciativa celebra o lançamento do jogo e reúne artistas associados ao universo musical de *Vice City* e Leonida. Como a estreia de GTA VI está marcada para 19 de novembro, o festival está previsto para dois dias depois — uma comparação entre as datas anunciadas, não um evento dentro do jogo. [Rockstar Newswire](https://www.rockstargames.com/newswire/article/o39o87a435a25a/grand-theft-auto-vi-the-festival) [IGN India](https://in.ign.com/grand-theft-auto-vi/276680/gta-6-rockstar-games-announces-special-live-event-to-celebrate-games-launch)

@@ -9,19 +9,19 @@ featured: true
 draft: false
 products:
   - name: "Teclado mecânico Basike ABNT2 Full Size, 111 teclas, Switch Red"
-    image: /manus-storage/basike-fullsize-abnt2_68b21ea6.webp
+    image: /assets/products/basike-fullsize-abnt2.webp
     description: "Teclado com fio USB, RGB, teclado numérico e anti-ghosting. O anúncio diz ABNT2, mas também exibe o campo de idioma 'Português Portugal'; confira a variante e as fotos antes de comprar."
     price: "Página do produto: R$ 249,99; link social: R$ 229; cupom exibido: R$ 244,99; consulta em 02/11/2026"
     badge: "4,8/5 · 69 opiniões"
     link: https://meli.la/27xoi7V
   - name: "Mouse gamer sem fio Hrebos IF-603 8.000 DPI com base RGB"
-    image: /manus-storage/hrebos-if603_f054a29c.webp
+    image: /assets/products/hrebos-if603.webp
     description: "Sensor óptico, 5 botões, 80 g, Bluetooth e 2,4 GHz, base de recarga RGB e bateria anunciada para até 50 h. O anúncio tem apenas 5 opiniões e sinaliza 'Atendimento ruim' para o vendedor; confira a reputação."
     price: "R$ 131 ou 4x de R$ 32,75; cupom exibido de R$ 127; consulta em 02/11/2026"
     badge: "5,0/5 · 5 opiniões"
     link: https://meli.la/1hrR4W4
   - name: "Controle sem fio Redfin Bluetooth para PC, PS4 e Smart TV"
-    image: /manus-storage/redfin-redfin_67b50d10.webp
+    image: /assets/products/redfin-redfin.webp
     description: "O anúncio indica Bluetooth, vibração, touchpad e conexão P2. É um modelo genérico; não é controle oficial Sony e não deve ser presumido compatível com PS5."
     price: "R$ 47,84 no Pix ou R$ 52 em outros meios; consulta em 02/11/2026"
     badge: "58% OFF no Pix, conforme o link"

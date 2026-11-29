@@ -9,7 +9,7 @@ featured: false
 draft: false
 products:
   - name: "Cadeira de Escritório Giant Gamer — recondicionada, cor sortida"
-    image: /manus-storage/giant-reconditioned_c98b2388.webp
+    image: /assets/products/giant-reconditioned.webp
     description: "A descrição do vendedor alerta que é recondicionada, com cor sortida, possíveis avarias e possibilidade de faltar almofada, braços ou parafusos. A página também exibe 'Novo' no cabeçalho; confirme a condição com o vendedor."
     price: "R$ 415,00 ou 12x de R$ 40,13; consulta em 02/11/2026"
     badge: "Recondicionada · cor sortida"

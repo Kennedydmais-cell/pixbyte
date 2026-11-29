@@ -7,7 +7,7 @@ excerpt: "O pré-download de GTA VI já começou para reservas digitais. Veja as
 tags: [gta vi, gta 6, lançamento, rockstar, ps5, xbox series]
 featured: false
 draft: false
-image: /manus-storage/async-images/Wz6s9fSTCI8MIcS6uAxohO/image-1.webp
+image: /assets/images/gta-vi-pre-download-212-gb.webp
 ---
 
 O pré-download digital de **GTA VI** começou em 10 de novembro para quem fez a pré-venda. A Rockstar informa que o arquivo pode exigir **até 212 GB de espaço disponível, dependendo do dispositivo**. Para jogadores de PS5, o PlayStation Blog orienta reservar **no mínimo 212 GB**. As duas formulações não significam que o tamanho seja idêntico em todas as plataformas. [Rockstar Games — pré-download](https://www.rockstargames.com/newswire/article/k4ak9okk485712/grand-theft-auto-vi-pre-load-begins-on-november-10) [PlayStation Blog](https://blog.playstation.com/2026/11/03/grand-theft-auto-vi-pre-download-begins-november-10/)

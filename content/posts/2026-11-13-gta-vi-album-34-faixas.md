@@ -7,7 +7,7 @@ excerpt: "Rockstar e Atlantic Records anunciam GTA VI: The Album para o mesmo di
 tags: [gta vi, gta 6, álbum, trilha sonora, rockstar, música]
 featured: false
 draft: false
-image: /manus-storage/async-images/Wz6s9fSTCI8MIcS6uAxohO/image-4.webp
+image: /assets/images/gta-vi-album-34-faixas.webp
 ---
 
 Além do lançamento do jogo, novembro terá uma estreia musical ligada à franquia: **GTA VI: The Album** está previsto para **19 de novembro de 2026**, em parceria com a Atlantic Records. A Rockstar diz que o álbum terá **34 faixas originais** e informa que seis músicas foram disponibilizadas nas plataformas de streaming no dia do anúncio, em 17 de setembro. [Rockstar Games — anúncio do álbum](https://www.rockstargames.com/newswire/article/7599a881942544/announcing-grand-theft-auto-vi-the-album-coming-november-19) [Billboard](https://www.billboard.com/music/music-news/grand-theft-auto-vi-the-album-videogame-soundtrack-1236342337/)
